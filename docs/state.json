@@ -1,8 +1,8 @@
 {
- "niveau": "ORANJE",
- "tijd": "2026-11-29T00:36:03.840797+01:00",
+ "niveau": "GROEN",
+ "tijd": "2026-11-29T07:04:15.918489+01:00",
  "redenen": [
-  "Satelliet: hotspot op 16.6 km (N, 28-11 14:16)"
+  "Geen hotspots binnen 80 km en geen lokale brandberichten in de laatste 48 uur"
  ],
  "mail": "GMAIL_USER/GMAIL_APP_PASSWORD niet gezet: geen mail verstuurd"
 }
