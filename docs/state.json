@@ -1,8 +1,9 @@
 {
- "niveau": "GROEN",
- "tijd": "2026-12-30T06:22:00.744847+01:00",
+ "niveau": "GEEL",
+ "tijd": "2026-12-30T14:47:28.562801+01:00",
  "redenen": [
-  "Geen hotspots binnen 80 km en geen lokale brandberichten in de laatste 48 uur"
+  "Nieuws: brandmeldingen in de regio (departementsniveau)",
+  "Weer verzwaart: windstoten tot 71 km/u verwacht (08:00u)"
  ],
  "mail": "GMAIL_USER/GMAIL_APP_PASSWORD niet gezet: geen mail verstuurd"
 }
