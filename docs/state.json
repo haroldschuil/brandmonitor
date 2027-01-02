@@ -1,8 +1,8 @@
 {
- "niveau": "GROEN",
- "tijd": "2027-01-02T06:12:14.182313+01:00",
+ "niveau": "GEEL",
+ "tijd": "2027-01-02T14:11:12.693230+01:00",
  "redenen": [
-  "Geen hotspots binnen 80 km en geen lokale brandberichten in de laatste 48 uur"
+  "Nieuws: brandmeldingen in de regio (departementsniveau)"
  ],
  "mail": "GMAIL_USER/GMAIL_APP_PASSWORD niet gezet: geen mail verstuurd"
 }
